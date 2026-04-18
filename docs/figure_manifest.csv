@@ -1,0 +1,12 @@
+figure,description,scripts
+Figure 1,Macro atlas,scripts/main_figures/Assemble_Figure1_Macro_Atlas.R
+Figure 2,Objective pathology modules,scripts/main_figures/Assemble_Figure2_Pathology_Modules.R
+Figure 3,Maturity deviation and stress,scripts/main_figures/Assemble_Figure3_Maturity_Stress.R
+Figure 4,Macrophage communication,scripts/main_figures/Assemble_Figure4_Macrophage_Communication.R
+Figure 5,Cross-space PPI,scripts/main_figures/Assemble_Figure5_CrossSpace_PPI.py
+Supplementary Figure 1,SingleR heatmap,scripts/main_figures/Step02_Fig1A_SingleR_Annotation.R
+Supplementary Figure 2,Pseudobulk validation,scripts/validation/Step12_Pseudobulk_Sertoli_Validation.R
+Supplementary Figure 3,Injury trajectory,scripts/validation/Step13_Sertoli_Injury_Trajectory.R
+Supplementary Figure 4,External replication,scripts/validation/Step14_External_Mechanism_Replication.R; scripts/validation/Assemble_Supplementary_Figure4.R
+Supplementary Figure 5,Single-cell vs pseudobulk concordance,scripts/validation/Step16_SC_vs_Pseudobulk_Consistency.R
+Supplementary Figure 6,CellOracle virtual knockout,scripts/virtual_ko/Step17a_CellOracle_Export_CurrentModel.R; scripts/virtual_ko/Step17b_CellOracle_VKO.py; scripts/virtual_ko/Step17c_CellOracle_ShiftPlot.py; scripts/validation/Assemble_Supplementary_Figure6.R

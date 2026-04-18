@@ -1,0 +1,26 @@
+"Adult_Disease_Group","Atlas_CellType","n_cells","Percentage"
+"Adult_Normal","Sertoli cells",704,4.55339240670073
+"Adult_Normal","Macrophages",182,1.1771554233232
+"Adult_Normal","Leydig/interstitial cells",156,1.00899036284846
+"Adult_Normal","Peritubular myoid/stromal cells",287,1.85628355216351
+"Adult_Normal","Peritubular myoid/pericytes",40,0.258715477653451
+"Adult_Normal","Contractile myoid cells",193,1.2483021796779
+"Adult_Normal","Endothelial cells",156,1.00899036284846
+"Adult_Normal","Interstitial stromal cells",456,2.94935644524934
+"Adult_Normal","Unresolved interstitial-like cells",2519,16.292607205226
+"Adult_Normal","T cells",13,0.0840825302373714
+"Adult_Normal","Spermatogonial-like germ cells",4257,27.5337947092685
+"Adult_Normal","Differentiating spermatogonia",15,0.097018304120044
+"Adult_Normal","Meiotic germ cells",4098,26.505400685596
+"Adult_Normal","Cycling germ cells",1599,10.3421512191967
+"Adult_Normal","Cycling meiotic germ cells",786,5.0837591358903
+"Adult_iNOA","Sertoli cells",2127,11.7170715584201
+"Adult_iNOA","Macrophages",1359,7.48636588993555
+"Adult_iNOA","Leydig/interstitial cells",3072,16.9228226739382
+"Adult_iNOA","Peritubular myoid/stromal cells",4988,27.4775519197929
+"Adult_iNOA","Peritubular myoid/pericytes",366,2.01619567013717
+"Adult_iNOA","Contractile myoid cells",90,0.495785820525533
+"Adult_iNOA","Endothelial cells",492,2.71029581887291
+"Adult_iNOA","Interstitial stromal cells",4829,26.6016636368644
+"Adult_iNOA","T cells",191,1.05216768578196
+"Adult_iNOA","Differentiating spermatogonia",639,3.52007932573128

@@ -1,0 +1,22 @@
+.DS_Store
+*.Rhistory
+*.RData
+*.Rproj.user
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+
+# Large analysis objects
+03_ProcessedData/*.rds
+03_ProcessedData/*.h5ad
+03_ProcessedData/*.loom
+04_Results/Restart_Analysis/*.rds
+04_Results/Restart_Analysis/*.h5ad
+04_Results/Restart_Analysis/*.loom
+04_Results/Restart_Analysis/*.mtx
+04_Results/Restart_Analysis/*.feather
+04_Results/Restart_Analysis/*.links
+
+# Generated figures can be recreated
+04_Results/Restart_Analysis/*.png
+04_Results/Restart_Analysis/*.pdf

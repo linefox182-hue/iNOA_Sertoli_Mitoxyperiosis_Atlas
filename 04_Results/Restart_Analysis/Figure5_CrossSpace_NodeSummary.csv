@@ -1,0 +1,30 @@
+gene,group,degree,weighted_degree,betweenness
+SRC,Bridge hub,18,15.685,0.521164
+PIK3CA,Bridge hub,13,10.961,0.400794
+EGFR,Bridge hub,21,15.368,0.373016
+GJA1,Cytoskeleton,12,8.29,0.354497
+TJP1,Cytoskeleton,11,9.013,0.351852
+AKT1,Bridge hub,21,17.565,0.312169
+CYCS,Mitochondria,18,12.772,0.301587
+ACTB,Cytoskeleton,22,15.602,0.28836
+TNFRSF1A,Receptor,17,12.425,0.179894
+BAX,Mitochondria,10,6.731,0.134921
+ACO2,Mitochondria,4,3.104,0.095238
+TNF,Ligand,20,15.213,0.07672
+TLR4,Receptor,17,12.772,0.071429
+MTOR,Bridge hub,17,12.53,0.071429
+BID,Mitochondria,6,4.731,0.071429
+GRN,Ligand,6,4.399,0.071429
+MAPK1,Bridge hub,16,12.173,0.058201
+CS,Mitochondria,6,4.411,0.044974
+MAPK3,Bridge hub,19,14.105,0.0
+RHOA,Cytoskeleton,19,13.75,0.0
+CDC42,Cytoskeleton,16,12.452,0.0
+PIK3R1,Bridge hub,14,10.769,0.0
+HMGB1,Ligand,13,7.856,0.0
+RICTOR,Bridge hub,10,6.482,0.0
+ATP5F1A,Mitochondria,5,3.534,0.0
+TNFRSF1B,Receptor,4,3.475,0.0
+BAK1,Mitochondria,4,3.395,0.0
+SORT1,Receptor,3,2.045,0.0
+CLDN11,Cytoskeleton,2,1.482,0.0

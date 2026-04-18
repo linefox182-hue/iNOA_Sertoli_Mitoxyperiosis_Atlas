@@ -1,0 +1,53 @@
+start,end,steps,path,min_edge_score,mean_edge_score,path_contains_bridge_hub,evidence_classes
+TNFRSF1A,BID,1,TNFRSF1A -> BID,0.8,0.8,False,experimental/database-supported
+TNFRSF1A,GJA1,2,TNFRSF1A -> SRC -> GJA1,0.934,0.966,True,experimental/database-supported; experimental/database-supported
+TNFRSF1A,RHOA,2,TNFRSF1A -> SRC -> RHOA,0.934,0.963,True,experimental/database-supported; experimental/database-supported
+TNFRSF1A,CYCS,2,TNFRSF1A -> TNF -> CYCS,0.81,0.905,False,experimental/database-supported; text-mining-dominant
+TNFRSF1B,CYCS,2,TNFRSF1B -> TNF -> CYCS,0.81,0.905,False,experimental/database-supported; text-mining-dominant
+TLR4,CYCS,2,TLR4 -> TNF -> CYCS,0.81,0.889,False,text-mining-dominant; text-mining-dominant
+SORT1,CS,2,SORT1 -> GRN -> CS,0.807,0.887,False,experimental/database-supported; experimental/database-supported
+TNFRSF1A,BAK1,2,TNFRSF1A -> BID -> BAK1,0.8,0.899,False,experimental/database-supported; experimental/database-supported
+TNFRSF1A,TJP1,3,TNFRSF1A -> SRC -> GJA1 -> TJP1,0.934,0.977,True,experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,GJA1,3,TNFRSF1B -> TNFRSF1A -> SRC -> GJA1,0.934,0.977,True,experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,RHOA,3,TNFRSF1B -> TNFRSF1A -> SRC -> RHOA,0.934,0.975,True,experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,CDC42,3,TLR4 -> PIK3CA -> AKT1 -> CDC42,0.928,0.975,True,experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1A,BAX,3,TNFRSF1A -> TNF -> CYCS -> BAX,0.81,0.934,False,experimental/database-supported; text-mining-dominant; experimental/database-supported
+TNFRSF1B,BAX,3,TNFRSF1B -> TNF -> CYCS -> BAX,0.81,0.934,False,experimental/database-supported; text-mining-dominant; experimental/database-supported
+TLR4,BAX,3,TLR4 -> TNF -> CYCS -> BAX,0.81,0.924,False,text-mining-dominant; text-mining-dominant; experimental/database-supported
+SORT1,ACO2,3,SORT1 -> GRN -> CS -> ACO2,0.807,0.925,False,experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,ATP5F1A,3,SORT1 -> GRN -> CS -> ATP5F1A,0.807,0.905,False,experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1A,ACO2,3,TNFRSF1A -> TNF -> CYCS -> ACO2,0.807,0.872,False,experimental/database-supported; text-mining-dominant; experimental/database-supported
+TNFRSF1B,ACO2,3,TNFRSF1B -> TNF -> CYCS -> ACO2,0.807,0.872,False,experimental/database-supported; text-mining-dominant; experimental/database-supported
+TLR4,ACO2,3,TLR4 -> TNF -> CYCS -> ACO2,0.807,0.862,False,text-mining-dominant; text-mining-dominant; experimental/database-supported
+TNFRSF1B,TJP1,4,TNFRSF1B -> TNFRSF1A -> SRC -> GJA1 -> TJP1,0.934,0.983,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1A,ACTB,4,TNFRSF1A -> SRC -> GJA1 -> TJP1 -> ACTB,0.934,0.979,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1A,CLDN11,4,TNFRSF1A -> SRC -> GJA1 -> TJP1 -> CLDN11,0.934,0.978,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,GJA1,4,TLR4 -> PIK3CA -> EGFR -> SRC -> GJA1,0.928,0.981,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,RHOA,4,TLR4 -> PIK3CA -> EGFR -> SRC -> RHOA,0.928,0.98,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,BID,4,TNFRSF1B -> TNF -> CYCS -> BAX -> BID,0.81,0.95,False,experimental/database-supported; text-mining-dominant; experimental/database-supported; experimental/database-supported
+TLR4,BID,4,TLR4 -> TNF -> CYCS -> BAX -> BID,0.81,0.943,False,text-mining-dominant; text-mining-dominant; experimental/database-supported; experimental/database-supported
+TNFRSF1A,CS,4,TNFRSF1A -> TNF -> CYCS -> ACO2 -> CS,0.807,0.904,False,experimental/database-supported; text-mining-dominant; experimental/database-supported; experimental/database-supported
+TNFRSF1B,CS,4,TNFRSF1B -> TNF -> CYCS -> ACO2 -> CS,0.807,0.904,False,experimental/database-supported; text-mining-dominant; experimental/database-supported; experimental/database-supported
+TLR4,CS,4,TLR4 -> TNF -> CYCS -> ACO2 -> CS,0.807,0.896,False,text-mining-dominant; text-mining-dominant; experimental/database-supported; experimental/database-supported
+SORT1,CYCS,4,SORT1 -> GRN -> CS -> ACO2 -> CYCS,0.807,0.895,False,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,GJA1,4,SORT1 -> GRN -> TNFRSF1A -> SRC -> GJA1,0.803,0.926,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,RHOA,4,SORT1 -> GRN -> TNFRSF1A -> SRC -> RHOA,0.803,0.924,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1A,CDC42,5,TNFRSF1A -> SRC -> EGFR -> PIK3CA -> AKT1 -> CDC42,0.934,0.986,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,ACTB,5,TNFRSF1B -> TNFRSF1A -> SRC -> GJA1 -> TJP1 -> ACTB,0.934,0.983,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,CLDN11,5,TNFRSF1B -> TNFRSF1A -> SRC -> GJA1 -> TJP1 -> CLDN11,0.934,0.982,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,TJP1,5,TLR4 -> PIK3CA -> EGFR -> SRC -> GJA1 -> TJP1,0.928,0.985,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,BAK1,5,TNFRSF1B -> TNF -> CYCS -> BAX -> BID -> BAK1,0.81,0.96,False,experimental/database-supported; text-mining-dominant; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,BAK1,5,TLR4 -> TNF -> CYCS -> BAX -> BID -> BAK1,0.81,0.954,False,text-mining-dominant; text-mining-dominant; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,BAX,5,SORT1 -> GRN -> CS -> ACO2 -> CYCS -> BAX,0.807,0.915,False,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,TJP1,5,SORT1 -> GRN -> TNFRSF1A -> SRC -> GJA1 -> TJP1,0.803,0.94,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1A,ATP5F1A,5,TNFRSF1A -> SRC -> GJA1 -> TJP1 -> ACTB -> ATP5F1A,0.642,0.912,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,CDC42,6,TNFRSF1B -> TNFRSF1A -> SRC -> EGFR -> PIK3CA -> AKT1 -> CDC42,0.934,0.988,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,ACTB,6,TLR4 -> PIK3CA -> EGFR -> SRC -> GJA1 -> TJP1 -> ACTB,0.928,0.985,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,CLDN11,6,TLR4 -> PIK3CA -> EGFR -> SRC -> GJA1 -> TJP1 -> CLDN11,0.928,0.984,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,BID,6,SORT1 -> GRN -> CS -> ACO2 -> CYCS -> BAX -> BID,0.807,0.929,False,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,ACTB,6,SORT1 -> GRN -> TNFRSF1A -> SRC -> GJA1 -> TJP1 -> ACTB,0.803,0.948,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,CLDN11,6,SORT1 -> GRN -> TNFRSF1A -> SRC -> GJA1 -> TJP1 -> CLDN11,0.803,0.947,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TNFRSF1B,ATP5F1A,6,TNFRSF1B -> TNFRSF1A -> SRC -> GJA1 -> TJP1 -> ACTB -> ATP5F1A,0.642,0.926,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,BAK1,7,SORT1 -> GRN -> CS -> ACO2 -> CYCS -> BAX -> BID -> BAK1,0.807,0.939,False,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+SORT1,CDC42,7,SORT1 -> GRN -> TNFRSF1A -> SRC -> EGFR -> PIK3CA -> AKT1 -> CDC42,0.803,0.957,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
+TLR4,ATP5F1A,7,TLR4 -> PIK3CA -> EGFR -> SRC -> GJA1 -> TJP1 -> ACTB -> ATP5F1A,0.642,0.936,True,experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported; experimental/database-supported
